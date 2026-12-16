@@ -27,6 +27,18 @@ go get thingfabric.dev/go-fabric
 🌐 [thingfabric.dev](https://thingfabric.dev/) ·
 All repositories are licensed under Apache-2.0.
 
+### Maintainer
+
+ThingFabric is maintained by [@SukramJ](https://github.com/SukramJ), who also
+maintains the Homematic integration for Home Assistant:
+
+- [homematicip_local](https://github.com/SukramJ/homematicip_local) — the
+  Home Assistant integration for Homematic(IP) via OpenCCU
+- [aiohomematic](https://github.com/SukramJ/aiohomematic) — the async Python
+  library behind it
+- [openccu-loom](https://github.com/SukramJ/openccu-loom) — a Go daemon that
+  bridges Homematic to MQTT, REST and, through go-fabric, to Matter
+
 ### Not certified
 
 These are independent open-source projects. They are **not certified by the
